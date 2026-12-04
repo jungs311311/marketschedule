@@ -1,10 +1,10 @@
 {
  "version": 1,
- "exported_at": "2026-12-04T12:00:02.306164+00:00",
+ "exported_at": "2026-12-03T23:00:05.132816+00:00",
  "provider_cache": [
   {
    "provider": "indicators",
-   "updated_at": "2026-12-04T09:02:40.510646+00:00",
+   "updated_at": "2026-12-03T20:02:43.185682+00:00",
    "payload": {
     "provider": "indicators",
     "events": [
@@ -797,12 +797,12 @@
     ],
     "coverage_start": "2026-11-19",
     "coverage_end": "2028-01-08",
-    "fetched_at": "2026-12-04T09:01:46.598873+00:00"
+    "fetched_at": "2026-12-03T20:01:50.976275+00:00"
    }
   },
   {
    "provider": "markets",
-   "updated_at": "2026-12-04T09:00:42.341692+00:00",
+   "updated_at": "2026-12-03T20:00:42.412773+00:00",
    "payload": {
     "provider": "markets",
     "events": [],
@@ -16344,12 +16344,12 @@
     ],
     "coverage_start": "2026-11-19",
     "coverage_end": "2028-01-08",
-    "fetched_at": "2026-12-04T09:00:28.419059+00:00"
+    "fetched_at": "2026-12-03T20:00:29.198042+00:00"
    }
   },
   {
    "provider": "monetary",
-   "updated_at": "2026-12-04T09:01:13.810042+00:00",
+   "updated_at": "2026-12-03T20:01:14.805992+00:00",
    "payload": {
     "provider": "monetary",
     "events": [
@@ -16660,12 +16660,12 @@
     ],
     "coverage_start": "2026-11-19",
     "coverage_end": "2028-01-08",
-    "fetched_at": "2026-12-04T09:00:42.353263+00:00"
+    "fetched_at": "2026-12-03T20:00:42.423755+00:00"
    }
   },
   {
    "provider": "options",
-   "updated_at": "2026-12-04T09:01:25.685840+00:00",
+   "updated_at": "2026-12-03T20:01:30.118824+00:00",
    "payload": {
     "provider": "options",
     "events": [
@@ -17441,12 +17441,12 @@
     ],
     "coverage_start": "2026-11-19",
     "coverage_end": "2028-01-08",
-    "fetched_at": "2026-12-04T09:01:13.811155+00:00"
+    "fetched_at": "2026-12-03T20:01:14.807145+00:00"
    }
   },
   {
    "provider": "rebalances",
-   "updated_at": "2026-12-04T09:01:46.598042+00:00",
+   "updated_at": "2026-12-03T20:01:50.975158+00:00",
    "payload": {
     "provider": "rebalances",
     "events": [
@@ -17715,7 +17715,7 @@
     ],
     "coverage_start": null,
     "coverage_end": null,
-    "fetched_at": "2026-12-04T09:01:25.687075+00:00"
+    "fetched_at": "2026-12-03T20:01:30.120070+00:00"
    }
   }
  ],
@@ -18543,10 +18543,6 @@
   {
    "idempotency_key": "2026-12-04:week-image",
    "sent_at": "2026-12-03T23:00:05.131327+00:00"
-  },
-  {
-   "idempotency_key": "2026-12-04:evening",
-   "sent_at": "2026-12-04T12:00:02.304720+00:00"
   }
  ],
  "changes": []
