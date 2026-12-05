@@ -1,10 +1,10 @@
 {
  "version": 1,
- "exported_at": "2026-12-04T23:00:04.974131+00:00",
+ "exported_at": "2026-12-04T12:00:02.306164+00:00",
  "provider_cache": [
   {
    "provider": "indicators",
-   "updated_at": "2026-12-04T20:02:38.531364+00:00",
+   "updated_at": "2026-12-04T09:02:40.510646+00:00",
    "payload": {
     "provider": "indicators",
     "events": [
@@ -795,18 +795,54 @@
      "us_cpi",
      "us_jobs"
     ],
-    "coverage_start": "2026-11-20",
-    "coverage_end": "2028-01-09",
-    "fetched_at": "2026-12-04T20:01:44.564468+00:00"
+    "coverage_start": "2026-11-19",
+    "coverage_end": "2028-01-08",
+    "fetched_at": "2026-12-04T09:01:46.598873+00:00"
    }
   },
   {
    "provider": "markets",
-   "updated_at": "2026-12-04T20:00:34.979906+00:00",
+   "updated_at": "2026-12-04T09:00:42.341692+00:00",
    "payload": {
     "provider": "markets",
     "events": [],
     "sessions": [
+     {
+      "market": "JP",
+      "date": "2026-11-04",
+      "status": "open",
+      "reason": "정상 개장",
+      "open_at": "2026-11-04T09:00:00+09:00",
+      "close_at": "2026-11-04T15:30:00+09:00",
+      "sources": [
+       "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
+      ],
+      "confirmed": true
+     },
+     {
+      "market": "KR",
+      "date": "2026-11-04",
+      "status": "open",
+      "reason": "정상 개장",
+      "open_at": "2026-11-04T09:00:00+09:00",
+      "close_at": "2026-11-04T15:30:00+09:00",
+      "sources": [
+       "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp"
+      ],
+      "confirmed": true
+     },
+     {
+      "market": "US",
+      "date": "2026-11-04",
+      "status": "open",
+      "reason": "정상 개장",
+      "open_at": "2026-11-04T09:30:00-05:00",
+      "close_at": "2026-11-04T16:00:00-05:00",
+      "sources": [
+       "https://www.nyse.com/trade/hours-calendars"
+      ],
+      "confirmed": true
+     },
      {
       "market": "JP",
       "date": "2026-11-05",
@@ -16286,42 +16322,6 @@
        "https://www.nyse.com/trade/hours-calendars"
       ],
       "confirmed": true
-     },
-     {
-      "market": "JP",
-      "date": "2028-01-09",
-      "status": "unknown",
-      "reason": "공식 연간 일정 미발표 또는 수집 실패",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
-      ],
-      "confirmed": false
-     },
-     {
-      "market": "KR",
-      "date": "2028-01-09",
-      "status": "unknown",
-      "reason": "공식 연간 일정 미발표 또는 수집 실패",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp"
-      ],
-      "confirmed": false
-     },
-     {
-      "market": "US",
-      "date": "2028-01-09",
-      "status": "closed",
-      "reason": "주말",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://www.nyse.com/trade/hours-calendars"
-      ],
-      "confirmed": true
      }
     ],
     "sources": [
@@ -16333,7 +16333,7 @@
      "한국시장 2026년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2027년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2028년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
-     "현재 확인 실패 항목 460개에 이전의 공식 확인값을 유지했습니다."
+     "현재 확인 실패 항목 461개에 이전의 공식 확인값을 유지했습니다."
     ],
     "successful_scopes": [
      "US"
@@ -16342,14 +16342,14 @@
      "JP",
      "KR"
     ],
-    "coverage_start": "2026-11-20",
-    "coverage_end": "2028-01-09",
-    "fetched_at": "2026-12-04T20:00:21.745041+00:00"
+    "coverage_start": "2026-11-19",
+    "coverage_end": "2028-01-08",
+    "fetched_at": "2026-12-04T09:00:28.419059+00:00"
    }
   },
   {
    "provider": "monetary",
-   "updated_at": "2026-12-04T20:01:09.597649+00:00",
+   "updated_at": "2026-12-04T09:01:13.810042+00:00",
    "payload": {
     "provider": "monetary",
     "events": [
@@ -16658,14 +16658,14 @@
      "fomc",
      "bok"
     ],
-    "coverage_start": "2026-11-20",
-    "coverage_end": "2028-01-09",
-    "fetched_at": "2026-12-04T20:00:34.986425+00:00"
+    "coverage_start": "2026-11-19",
+    "coverage_end": "2028-01-08",
+    "fetched_at": "2026-12-04T09:00:42.353263+00:00"
    }
   },
   {
    "provider": "options",
-   "updated_at": "2026-12-04T20:01:23.510817+00:00",
+   "updated_at": "2026-12-04T09:01:25.685840+00:00",
    "payload": {
     "provider": "options",
     "events": [
@@ -17439,14 +17439,14 @@
     "failed_scopes": [
      "us_options"
     ],
-    "coverage_start": "2026-11-20",
-    "coverage_end": "2028-01-09",
-    "fetched_at": "2026-12-04T20:01:09.598560+00:00"
+    "coverage_start": "2026-11-19",
+    "coverage_end": "2028-01-08",
+    "fetched_at": "2026-12-04T09:01:13.811155+00:00"
    }
   },
   {
    "provider": "rebalances",
-   "updated_at": "2026-12-04T20:01:44.563833+00:00",
+   "updated_at": "2026-12-04T09:01:46.598042+00:00",
    "payload": {
     "provider": "rebalances",
     "events": [
@@ -17715,7 +17715,7 @@
     ],
     "coverage_start": null,
     "coverage_end": null,
-    "fetched_at": "2026-12-04T20:01:23.511741+00:00"
+    "fetched_at": "2026-12-04T09:01:25.687075+00:00"
    }
   }
  ],
@@ -18547,14 +18547,6 @@
   {
    "idempotency_key": "2026-12-04:evening",
    "sent_at": "2026-12-04T12:00:02.304720+00:00"
-  },
-  {
-   "idempotency_key": "2026-12-05:morning",
-   "sent_at": "2026-12-04T23:00:01.688034+00:00"
-  },
-  {
-   "idempotency_key": "2026-12-05:week-image",
-   "sent_at": "2026-12-04T23:00:04.973179+00:00"
   }
  ],
  "changes": []
