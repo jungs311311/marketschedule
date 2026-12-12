@@ -1,10 +1,10 @@
 {
  "version": 1,
- "exported_at": "2026-12-11T23:00:05.677574+00:00",
+ "exported_at": "2026-12-11T12:00:02.642612+00:00",
  "provider_cache": [
   {
    "provider": "indicators",
-   "updated_at": "2026-12-11T20:02:33.727947+00:00",
+   "updated_at": "2026-12-11T09:02:35.669795+00:00",
    "payload": {
     "provider": "indicators",
     "events": [
@@ -775,36 +775,74 @@
     ],
     "sessions": [],
     "sources": [
-     "https://www.bls.gov/schedule/news_release/cpi.htm",
-     "https://www.bls.gov/schedule/news_release/empsit.htm",
      "https://www.bea.gov/news/schedule",
      "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
      "https://kostat.go.kr/ansk/file/schedule_2026.pdf"
     ],
     "warnings": [
+     "미국 CPI(소비자물가) 발표 일정 수집 실패: FetchError: Source request failed (HTTPError)",
+     "미국 고용보고서 발표 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "통계청 2027년 공표일정 아직 확인 안 됨 (FetchError)",
-     "통계청 2028년 공표일정 아직 확인 안 됨 (FetchError)"
+     "통계청 2028년 공표일정 아직 확인 안 됨 (FetchError)",
+     "현재 확인 실패 항목 26개에 이전의 공식 확인값을 유지했습니다."
     ],
     "successful_scopes": [
-     "us_cpi",
-     "us_jobs",
      "us_pce",
      "boj",
      "kr_cpi"
     ],
-    "failed_scopes": [],
-    "coverage_start": "2026-11-27",
-    "coverage_end": "2028-01-16",
-    "fetched_at": "2026-12-11T20:01:47.382565+00:00"
+    "failed_scopes": [
+     "us_cpi",
+     "us_jobs"
+    ],
+    "coverage_start": "2026-11-26",
+    "coverage_end": "2028-01-15",
+    "fetched_at": "2026-12-11T09:01:40.332359+00:00"
    }
   },
   {
    "provider": "markets",
-   "updated_at": "2026-12-11T20:00:43.550087+00:00",
+   "updated_at": "2026-12-11T09:00:35.255957+00:00",
    "payload": {
     "provider": "markets",
     "events": [],
     "sessions": [
+     {
+      "market": "JP",
+      "date": "2026-11-11",
+      "status": "open",
+      "reason": "정상 개장",
+      "open_at": "2026-11-11T09:00:00+09:00",
+      "close_at": "2026-11-11T15:30:00+09:00",
+      "sources": [
+       "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
+      ],
+      "confirmed": true
+     },
+     {
+      "market": "KR",
+      "date": "2026-11-11",
+      "status": "open",
+      "reason": "정상 개장",
+      "open_at": "2026-11-11T09:00:00+09:00",
+      "close_at": "2026-11-11T15:30:00+09:00",
+      "sources": [
+       "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp"
+      ],
+      "confirmed": true
+     },
+     {
+      "market": "US",
+      "date": "2026-11-11",
+      "status": "open",
+      "reason": "정상 개장",
+      "open_at": "2026-11-11T09:30:00-05:00",
+      "close_at": "2026-11-11T16:00:00-05:00",
+      "sources": [
+       "https://www.nyse.com/trade/hours-calendars"
+      ],
+      "confirmed": true
+     },
      {
       "market": "JP",
       "date": "2026-11-12",
@@ -16284,42 +16322,6 @@
        "https://www.nyse.com/trade/hours-calendars"
       ],
       "confirmed": true
-     },
-     {
-      "market": "JP",
-      "date": "2028-01-16",
-      "status": "unknown",
-      "reason": "공식 연간 일정 미발표 또는 수집 실패",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
-      ],
-      "confirmed": false
-     },
-     {
-      "market": "KR",
-      "date": "2028-01-16",
-      "status": "unknown",
-      "reason": "공식 연간 일정 미발표 또는 수집 실패",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp"
-      ],
-      "confirmed": false
-     },
-     {
-      "market": "US",
-      "date": "2028-01-16",
-      "status": "closed",
-      "reason": "주말",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://www.nyse.com/trade/hours-calendars"
-      ],
-      "confirmed": true
      }
     ],
     "sources": [
@@ -16331,7 +16333,7 @@
      "한국시장 2026년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2027년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2028년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
-     "현재 확인 실패 항목 453개에 이전의 공식 확인값을 유지했습니다."
+     "현재 확인 실패 항목 454개에 이전의 공식 확인값을 유지했습니다."
     ],
     "successful_scopes": [
      "US"
@@ -16340,14 +16342,14 @@
      "JP",
      "KR"
     ],
-    "coverage_start": "2026-11-27",
-    "coverage_end": "2028-01-16",
-    "fetched_at": "2026-12-11T20:00:31.585951+00:00"
+    "coverage_start": "2026-11-26",
+    "coverage_end": "2028-01-15",
+    "fetched_at": "2026-12-11T09:00:24.010929+00:00"
    }
   },
   {
    "provider": "monetary",
-   "updated_at": "2026-12-11T20:01:16.508957+00:00",
+   "updated_at": "2026-12-11T09:01:07.379296+00:00",
    "payload": {
     "provider": "monetary",
     "events": [
@@ -16647,7 +16649,7 @@
      "FOMC 아직 확인되지 않은 연도: [2028]",
      "한국은행 2027년 수집 실패: ValueError: 한국은행 2027년 일정 제목을 확인할 수 없습니다",
      "한국은행 2028년 수집 실패: ValueError: 한국은행 2028년 일정 제목을 확인할 수 없습니다",
-     "현재 확인 실패 항목 2개에 이전의 공식 확인값을 유지했습니다."
+     "현재 확인 실패 항목 1개에 이전의 공식 확인값을 유지했습니다."
     ],
     "successful_scopes": [
      "dst"
@@ -16656,14 +16658,14 @@
      "fomc",
      "bok"
     ],
-    "coverage_start": "2026-11-27",
-    "coverage_end": "2028-01-16",
-    "fetched_at": "2026-12-11T20:00:43.561788+00:00"
+    "coverage_start": "2026-11-26",
+    "coverage_end": "2028-01-15",
+    "fetched_at": "2026-12-11T09:00:35.267084+00:00"
    }
   },
   {
    "provider": "options",
-   "updated_at": "2026-12-11T20:01:27.854687+00:00",
+   "updated_at": "2026-12-11T09:01:20.693070+00:00",
    "payload": {
     "provider": "options",
     "events": [
@@ -17460,14 +17462,14 @@
     "failed_scopes": [
      "us_options"
     ],
-    "coverage_start": "2026-11-27",
-    "coverage_end": "2028-01-16",
-    "fetched_at": "2026-12-11T20:01:16.510369+00:00"
+    "coverage_start": "2026-11-26",
+    "coverage_end": "2028-01-15",
+    "fetched_at": "2026-12-11T09:01:07.380268+00:00"
    }
   },
   {
    "provider": "rebalances",
-   "updated_at": "2026-12-11T20:01:47.381324+00:00",
+   "updated_at": "2026-12-11T09:01:40.331230+00:00",
    "payload": {
     "provider": "rebalances",
     "events": [
@@ -17714,22 +17716,14 @@
      "https://www.msci.com/eqb/pressreleases/archive/MSCI_Nov25_QIRPR.pdf",
      "https://www.msci.com/eqb/pressreleases/archive/MSCI_Aug25_QIRPR.pdf",
      "https://www.msci.com/eqb/pressreleases/archive/MSCI_May25_QIRPR.pdf",
-     "https://www.msci.com/eqb/pressreleases/archive/MSCI_Feb25_QIRPR.pdf",
-     "https://ir.nasdaq.com/rss/news-releases.xml",
-     "https://ir.nasdaq.com/news-and-events/press-releases",
-     "https://ir.nasdaq.com/news-and-events/press-releases?page=0",
-     "https://ir.nasdaq.com/news-and-events/press-releases?page=1",
-     "https://ir.nasdaq.com/news-and-events/press-releases?page=2"
+     "https://www.msci.com/eqb/pressreleases/archive/MSCI_Feb25_QIRPR.pdf"
     ],
     "warnings": [
      "nasdaq 방법론: 수집 또는 해석 실패 (FetchError). 일정 없음으로 판단할 수 없습니다.",
      "sp500 방법론: 수집 또는 해석 실패 (FetchError). 일정 없음으로 판단할 수 없습니다.",
-     "nasdaq 개별 공지 anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual: 수집 또는 해석 실패 (ValueError). 일정 없음으로 판단할 수 없습니다.",
-     "nasdaq 개별 공지 pdf: 수집 또는 해석 실패 (ValueError). 일정 없음으로 판단할 수 없습니다.",
-     "nasdaq 개별 공지 pdf: 수집 또는 해석 실패 (ValueError). 일정 없음으로 판단할 수 없습니다.",
-     "nasdaq 개별 공지 moderna-inc-join-nasdaq-100-indexr-beginning-october-9-2026: 수집 또는 해석 실패 (ValueError). 일정 없음으로 판단할 수 없습니다.",
-     "nasdaq 개별 공지 pdf: 수집 또는 해석 실패 (ValueError). 일정 없음으로 판단할 수 없습니다.",
-     "nasdaq 개별 공지 space-exploration-technologies-corporation-join-nasdaq-100: 수집 또는 해석 실패 (ValueError). 일정 없음으로 판단할 수 없습니다.",
+     "Nasdaq 공식 뉴스 RSS: 수집 또는 해석 실패 (FetchError). 일정 없음으로 판단할 수 없습니다.",
+     "nasdaq 공식 공지 목록: 수집 또는 해석 실패 (FetchError). 일정 없음으로 판단할 수 없습니다.",
+     "nasdaq: 공개 뉴스 목록에서 대상 공지를 찾지 못했습니다. 수시 편출입·특별 리밸런싱 부재를 확인한 것은 아닙니다.",
      "sp500 공식 공지 목록: 수집 또는 해석 실패 (FetchError). 일정 없음으로 판단할 수 없습니다.",
      "sp500: 공개 뉴스 목록에서 대상 공지를 찾지 못했습니다. 수시 편출입·특별 리밸런싱 부재를 확인한 것은 아닙니다.",
      "리밸런싱 확인범위: MSCI 공개 정기 리뷰 자료와 Nasdaq/S&P 공개 최신 뉴스 및 최대 3개 추가 페이지입니다. 향후 미발표 일정·수시 편출입·특별 변경 전체의 부재는 보장하지 않습니다.",
@@ -17744,7 +17738,7 @@
     ],
     "coverage_start": null,
     "coverage_end": null,
-    "fetched_at": "2026-12-11T20:01:27.856050+00:00"
+    "fetched_at": "2026-12-11T09:01:20.694228+00:00"
    }
   }
  ],
@@ -18660,14 +18654,6 @@
   {
    "idempotency_key": "2026-12-11:evening",
    "sent_at": "2026-12-11T12:00:02.641257+00:00"
-  },
-  {
-   "idempotency_key": "2026-12-12:morning",
-   "sent_at": "2026-12-11T23:00:02.174325+00:00"
-  },
-  {
-   "idempotency_key": "2026-12-12:week-image",
-   "sent_at": "2026-12-11T23:00:05.676008+00:00"
   }
  ],
  "changes": []
