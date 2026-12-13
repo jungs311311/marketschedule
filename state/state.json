@@ -1,10 +1,10 @@
 {
  "version": 1,
- "exported_at": "2026-12-12T23:00:05.459710+00:00",
+ "exported_at": "2026-12-13T12:00:02.551678+00:00",
  "provider_cache": [
   {
    "provider": "indicators",
-   "updated_at": "2026-12-12T20:05:53.512498+00:00",
+   "updated_at": "2026-12-13T09:02:11.778634+00:00",
    "payload": {
     "provider": "indicators",
     "events": [
@@ -778,31 +778,29 @@
      "https://www.bls.gov/schedule/news_release/cpi.htm",
      "https://www.bls.gov/schedule/news_release/empsit.htm",
      "https://www.bea.gov/news/schedule",
-     "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+     "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+     "https://kostat.go.kr/ansk/file/schedule_2026.pdf"
     ],
     "warnings": [
-     "통계청 2026년 공표일정 수집 실패: FetchError: Source request failed (URLError)",
      "통계청 2027년 공표일정 아직 확인 안 됨 (FetchError)",
-     "통계청 2028년 공표일정 아직 확인 안 됨 (FetchError)",
-     "현재 확인 실패 항목 2개에 이전의 공식 확인값을 유지했습니다."
+     "통계청 2028년 공표일정 아직 확인 안 됨 (FetchError)"
     ],
     "successful_scopes": [
      "us_cpi",
      "us_jobs",
      "us_pce",
-     "boj"
-    ],
-    "failed_scopes": [
+     "boj",
      "kr_cpi"
     ],
+    "failed_scopes": [],
     "coverage_start": "2026-11-28",
     "coverage_end": "2028-01-17",
-    "fetched_at": "2026-12-12T20:01:57.389244+00:00"
+    "fetched_at": "2026-12-13T09:01:32.891142+00:00"
    }
   },
   {
    "provider": "markets",
-   "updated_at": "2026-12-12T20:00:54.380185+00:00",
+   "updated_at": "2026-12-13T09:00:34.243243+00:00",
    "payload": {
     "provider": "markets",
     "events": [],
@@ -16344,12 +16342,12 @@
     ],
     "coverage_start": "2026-11-28",
     "coverage_end": "2028-01-17",
-    "fetched_at": "2026-12-12T20:00:43.172384+00:00"
+    "fetched_at": "2026-12-13T09:00:23.510514+00:00"
    }
   },
   {
    "provider": "monetary",
-   "updated_at": "2026-12-12T20:01:27.638483+00:00",
+   "updated_at": "2026-12-13T09:01:06.506436+00:00",
    "payload": {
     "provider": "monetary",
     "events": [
@@ -16660,12 +16658,12 @@
     ],
     "coverage_start": "2026-11-28",
     "coverage_end": "2028-01-17",
-    "fetched_at": "2026-12-12T20:00:54.387901+00:00"
+    "fetched_at": "2026-12-13T09:00:34.256569+00:00"
    }
   },
   {
    "provider": "options",
-   "updated_at": "2026-12-12T20:01:38.833169+00:00",
+   "updated_at": "2026-12-13T09:01:16.316415+00:00",
    "payload": {
     "provider": "options",
     "events": [
@@ -17464,12 +17462,12 @@
     ],
     "coverage_start": "2026-11-28",
     "coverage_end": "2028-01-17",
-    "fetched_at": "2026-12-12T20:01:27.639483+00:00"
+    "fetched_at": "2026-12-13T09:01:06.507325+00:00"
    }
   },
   {
    "provider": "rebalances",
-   "updated_at": "2026-12-12T20:01:57.388537+00:00",
+   "updated_at": "2026-12-13T09:01:32.890338+00:00",
    "payload": {
     "provider": "rebalances",
     "events": [
@@ -17746,7 +17744,7 @@
     ],
     "coverage_start": null,
     "coverage_end": null,
-    "fetched_at": "2026-12-12T20:01:38.833995+00:00"
+    "fetched_at": "2026-12-13T09:01:16.317706+00:00"
    }
   }
  ],
@@ -18682,6 +18680,10 @@
   {
    "idempotency_key": "2026-12-13:week-image",
    "sent_at": "2026-12-12T23:00:05.458363+00:00"
+  },
+  {
+   "idempotency_key": "2026-12-13:evening",
+   "sent_at": "2026-12-13T12:00:02.550103+00:00"
   }
  ],
  "changes": []
