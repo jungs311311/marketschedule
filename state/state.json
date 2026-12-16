@@ -1,10 +1,10 @@
 {
  "version": 1,
- "exported_at": "2026-12-15T23:00:03.528379+00:00",
+ "exported_at": "2026-12-15T12:00:02.025962+00:00",
  "provider_cache": [
   {
    "provider": "indicators",
-   "updated_at": "2026-12-15T20:02:41.297415+00:00",
+   "updated_at": "2026-12-15T09:02:30.399636+00:00",
    "payload": {
     "provider": "indicators",
     "events": [
@@ -793,18 +793,54 @@
      "kr_cpi"
     ],
     "failed_scopes": [],
-    "coverage_start": "2026-12-01",
-    "coverage_end": "2028-01-20",
-    "fetched_at": "2026-12-15T20:02:25.941397+00:00"
+    "coverage_start": "2026-11-30",
+    "coverage_end": "2028-01-19",
+    "fetched_at": "2026-12-15T09:01:40.832708+00:00"
    }
   },
   {
    "provider": "markets",
-   "updated_at": "2026-12-15T20:01:16.817355+00:00",
+   "updated_at": "2026-12-15T09:00:39.579322+00:00",
    "payload": {
     "provider": "markets",
     "events": [],
     "sessions": [
+     {
+      "market": "JP",
+      "date": "2026-11-15",
+      "status": "closed",
+      "reason": "주말",
+      "open_at": null,
+      "close_at": null,
+      "sources": [
+       "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
+      ],
+      "confirmed": true
+     },
+     {
+      "market": "KR",
+      "date": "2026-11-15",
+      "status": "closed",
+      "reason": "주말",
+      "open_at": null,
+      "close_at": null,
+      "sources": [
+       "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp"
+      ],
+      "confirmed": true
+     },
+     {
+      "market": "US",
+      "date": "2026-11-15",
+      "status": "closed",
+      "reason": "주말",
+      "open_at": null,
+      "close_at": null,
+      "sources": [
+       "https://www.nyse.com/trade/hours-calendars"
+      ],
+      "confirmed": true
+     },
      {
       "market": "JP",
       "date": "2026-11-16",
@@ -16284,42 +16320,6 @@
        "https://www.nyse.com/trade/hours-calendars"
       ],
       "confirmed": true
-     },
-     {
-      "market": "JP",
-      "date": "2028-01-20",
-      "status": "unknown",
-      "reason": "공식 연간 일정 미발표 또는 수집 실패",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
-      ],
-      "confirmed": false
-     },
-     {
-      "market": "KR",
-      "date": "2028-01-20",
-      "status": "unknown",
-      "reason": "공식 연간 일정 미발표 또는 수집 실패",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp"
-      ],
-      "confirmed": false
-     },
-     {
-      "market": "US",
-      "date": "2028-01-20",
-      "status": "open",
-      "reason": "정상 개장",
-      "open_at": "2028-01-20T09:30:00-05:00",
-      "close_at": "2028-01-20T16:00:00-05:00",
-      "sources": [
-       "https://www.nyse.com/trade/hours-calendars"
-      ],
-      "confirmed": true
      }
     ],
     "sources": [
@@ -16331,7 +16331,7 @@
      "한국시장 2026년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2027년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2028년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
-     "현재 확인 실패 항목 449개에 이전의 공식 확인값을 유지했습니다."
+     "현재 확인 실패 항목 450개에 이전의 공식 확인값을 유지했습니다."
     ],
     "successful_scopes": [
      "US"
@@ -16340,14 +16340,14 @@
      "JP",
      "KR"
     ],
-    "coverage_start": "2026-12-01",
-    "coverage_end": "2028-01-20",
-    "fetched_at": "2026-12-15T20:01:04.829471+00:00"
+    "coverage_start": "2026-11-30",
+    "coverage_end": "2028-01-19",
+    "fetched_at": "2026-12-15T09:00:28.743386+00:00"
    }
   },
   {
    "provider": "monetary",
-   "updated_at": "2026-12-15T20:01:50.898749+00:00",
+   "updated_at": "2026-12-15T09:01:12.771503+00:00",
    "payload": {
     "provider": "monetary",
     "events": [
@@ -16656,14 +16656,14 @@
      "fomc",
      "bok"
     ],
-    "coverage_start": "2026-12-01",
-    "coverage_end": "2028-01-20",
-    "fetched_at": "2026-12-15T20:01:16.825257+00:00"
+    "coverage_start": "2026-11-30",
+    "coverage_end": "2028-01-19",
+    "fetched_at": "2026-12-15T09:00:39.586099+00:00"
    }
   },
   {
    "provider": "options",
-   "updated_at": "2026-12-15T20:02:03.472988+00:00",
+   "updated_at": "2026-12-15T09:01:24.538277+00:00",
    "payload": {
     "provider": "options",
     "events": [
@@ -17460,14 +17460,14 @@
     "failed_scopes": [
      "us_options"
     ],
-    "coverage_start": "2026-12-01",
-    "coverage_end": "2028-01-20",
-    "fetched_at": "2026-12-15T20:01:50.899771+00:00"
+    "coverage_start": "2026-11-30",
+    "coverage_end": "2028-01-19",
+    "fetched_at": "2026-12-15T09:01:12.772160+00:00"
    }
   },
   {
    "provider": "rebalances",
-   "updated_at": "2026-12-15T20:02:25.940789+00:00",
+   "updated_at": "2026-12-15T09:01:40.831888+00:00",
    "payload": {
     "provider": "rebalances",
     "events": [
@@ -17493,6 +17493,46 @@
       "announcement_date": "2026-09-04",
       "implementation_date": "2026-09-18",
       "effective_date": "2026-09-21"
+     },
+     {
+      "id": "msci:KR:2026-11-30",
+      "category": "msci",
+      "title": "MSCI 정기 리뷰 종가 반영",
+      "market": "KR",
+      "trade_date": "2026-11-30",
+      "slot": "morning",
+      "phase": "implementation",
+      "occurs_at": "2026-11-30T15:30:00+09:00",
+      "details": [
+       "MSCI 공식 발표문의 종가 반영일입니다. 개별 종목 편출입 내역은 원문에서 확인하세요."
+      ],
+      "sources": [
+       "https://www.msci.com/eqb/pressreleases/archive/MSCI_Nov26_QIRPR.pdf"
+      ],
+      "confirmed": true,
+      "announcement_date": "2026-11-11",
+      "implementation_date": "2026-11-30",
+      "effective_date": null
+     },
+     {
+      "id": "msci:US:2026-11-30",
+      "category": "msci",
+      "title": "MSCI 정기 리뷰 종가 반영",
+      "market": "US",
+      "trade_date": "2026-11-30",
+      "slot": "evening",
+      "phase": "implementation",
+      "occurs_at": "2026-11-30T16:00:00-05:00",
+      "details": [
+       "MSCI 공식 발표문의 종가 반영일입니다. 개별 종목 편출입 내역은 원문에서 확인하세요."
+      ],
+      "sources": [
+       "https://www.msci.com/eqb/pressreleases/archive/MSCI_Nov26_QIRPR.pdf"
+      ],
+      "confirmed": true,
+      "announcement_date": "2026-11-11",
+      "implementation_date": "2026-11-30",
+      "effective_date": null
      },
      {
       "id": "msci:KR:2027-03-01",
@@ -17704,7 +17744,7 @@
     ],
     "coverage_start": null,
     "coverage_end": null,
-    "fetched_at": "2026-12-15T20:02:03.473873+00:00"
+    "fetched_at": "2026-12-15T09:01:24.539220+00:00"
    }
   }
  ],
@@ -18668,14 +18708,6 @@
   {
    "idempotency_key": "2026-12-15:evening",
    "sent_at": "2026-12-15T12:00:02.024670+00:00"
-  },
-  {
-   "idempotency_key": "2026-12-16:morning",
-   "sent_at": "2026-12-15T23:00:01.618750+00:00"
-  },
-  {
-   "idempotency_key": "2026-12-16:week-image",
-   "sent_at": "2026-12-15T23:00:03.527345+00:00"
   }
  ],
  "changes": []
