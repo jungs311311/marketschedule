@@ -1,10 +1,10 @@
 {
  "version": 1,
- "exported_at": "2026-12-22T23:00:03.196335+00:00",
+ "exported_at": "2026-12-22T12:00:02.107363+00:00",
  "provider_cache": [
   {
    "provider": "indicators",
-   "updated_at": "2026-12-22T20:05:28.845350+00:00",
+   "updated_at": "2026-12-22T09:01:52.258908+00:00",
    "payload": {
     "provider": "indicators",
     "events": [
@@ -738,35 +738,69 @@
      "https://www.bls.gov/schedule/news_release/cpi.htm",
      "https://www.bls.gov/schedule/news_release/empsit.htm",
      "https://www.bea.gov/news/schedule",
-     "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+     "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+     "https://kostat.go.kr/ansk/file/schedule_2026.pdf"
     ],
     "warnings": [
-     "통계청 2026년 공표일정 수집 실패: FetchError: Source request failed (URLError)",
      "통계청 2027년 공표일정 아직 확인 안 됨 (FetchError)",
-     "통계청 2028년 공표일정 아직 확인 안 됨 (FetchError)",
-     "현재 확인 실패 항목 1개에 이전의 공식 확인값을 유지했습니다."
+     "통계청 2028년 공표일정 아직 확인 안 됨 (FetchError)"
     ],
     "successful_scopes": [
      "us_cpi",
      "us_jobs",
      "us_pce",
-     "boj"
-    ],
-    "failed_scopes": [
+     "boj",
      "kr_cpi"
     ],
-    "coverage_start": "2026-12-08",
-    "coverage_end": "2028-01-27",
-    "fetched_at": "2026-12-22T20:01:33.492799+00:00"
+    "failed_scopes": [],
+    "coverage_start": "2026-12-07",
+    "coverage_end": "2028-01-26",
+    "fetched_at": "2026-12-22T09:01:14.713208+00:00"
    }
   },
   {
    "provider": "markets",
-   "updated_at": "2026-12-22T20:00:59.684011+00:00",
+   "updated_at": "2026-12-22T09:00:38.839386+00:00",
    "payload": {
     "provider": "markets",
     "events": [],
     "sessions": [
+     {
+      "market": "JP",
+      "date": "2026-11-22",
+      "status": "closed",
+      "reason": "주말",
+      "open_at": null,
+      "close_at": null,
+      "sources": [
+       "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
+      ],
+      "confirmed": true
+     },
+     {
+      "market": "KR",
+      "date": "2026-11-22",
+      "status": "closed",
+      "reason": "주말",
+      "open_at": null,
+      "close_at": null,
+      "sources": [
+       "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp"
+      ],
+      "confirmed": true
+     },
+     {
+      "market": "US",
+      "date": "2026-11-22",
+      "status": "closed",
+      "reason": "주말",
+      "open_at": null,
+      "close_at": null,
+      "sources": [
+       "https://www.nyse.com/trade/hours-calendars"
+      ],
+      "confirmed": true
+     },
      {
       "market": "JP",
       "date": "2026-11-23",
@@ -16246,68 +16280,34 @@
        "https://www.nyse.com/trade/hours-calendars"
       ],
       "confirmed": true
-     },
-     {
-      "market": "JP",
-      "date": "2028-01-27",
-      "status": "unknown",
-      "reason": "공식 연간 일정 미발표 또는 수집 실패",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
-      ],
-      "confirmed": false
-     },
-     {
-      "market": "KR",
-      "date": "2028-01-27",
-      "status": "unknown",
-      "reason": "공식 연간 일정 미발표 또는 수집 실패",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp"
-      ],
-      "confirmed": false
-     },
-     {
-      "market": "US",
-      "date": "2028-01-27",
-      "status": "unknown",
-      "reason": "공식 연간 일정 미발표 또는 수집 실패",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://www.nyse.com/trade/hours-calendars"
-      ],
-      "confirmed": false
      }
     ],
     "sources": [
+     "https://www.nyse.com/trade/hours-calendars",
      "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
     ],
     "warnings": [
-     "미국시장 일정 수집 실패: FetchError: Source request failed (HTTPError)",
+     "Nasdaq 교차검증 실패: ValueError: Nasdaq 휴장 표 없음",
      "한국시장 2026년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2027년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2028년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
-     "현재 확인 실패 항목 857개에 이전의 공식 확인값을 유지했습니다."
+     "현재 확인 실패 항목 443개에 이전의 공식 확인값을 유지했습니다."
     ],
-    "successful_scopes": [],
+    "successful_scopes": [
+     "US"
+    ],
     "failed_scopes": [
-     "US",
      "JP",
      "KR"
     ],
-    "coverage_start": "2026-12-08",
-    "coverage_end": "2028-01-27",
-    "fetched_at": "2026-12-22T20:00:46.412722+00:00"
+    "coverage_start": "2026-12-07",
+    "coverage_end": "2028-01-26",
+    "fetched_at": "2026-12-22T09:00:28.310992+00:00"
    }
   },
   {
    "provider": "monetary",
-   "updated_at": "2026-12-22T20:01:08.158012+00:00",
+   "updated_at": "2026-12-22T09:00:46.159519+00:00",
    "payload": {
     "provider": "monetary",
     "events": [
@@ -16616,14 +16616,14 @@
      "fomc",
      "bok"
     ],
-    "coverage_start": "2026-12-08",
-    "coverage_end": "2028-01-27",
-    "fetched_at": "2026-12-22T20:00:59.692364+00:00"
+    "coverage_start": "2026-12-07",
+    "coverage_end": "2028-01-26",
+    "fetched_at": "2026-12-22T09:00:38.849993+00:00"
    }
   },
   {
    "provider": "options",
-   "updated_at": "2026-12-22T20:01:17.974747+00:00",
+   "updated_at": "2026-12-22T09:00:58.786453+00:00",
    "payload": {
     "provider": "options",
     "events": [
@@ -17449,14 +17449,14 @@
     "failed_scopes": [
      "us_options"
     ],
-    "coverage_start": "2026-12-08",
-    "coverage_end": "2028-01-27",
-    "fetched_at": "2026-12-22T20:01:08.158733+00:00"
+    "coverage_start": "2026-12-07",
+    "coverage_end": "2028-01-26",
+    "fetched_at": "2026-12-22T09:00:46.160909+00:00"
    }
   },
   {
    "provider": "rebalances",
-   "updated_at": "2026-12-22T20:01:33.492135+00:00",
+   "updated_at": "2026-12-22T09:01:14.711814+00:00",
    "payload": {
     "provider": "rebalances",
     "events": [
@@ -17693,7 +17693,7 @@
     ],
     "coverage_start": null,
     "coverage_end": null,
-    "fetched_at": "2026-12-22T20:01:17.975587+00:00"
+    "fetched_at": "2026-12-22T09:00:58.787979+00:00"
    }
   }
  ],
@@ -18737,14 +18737,6 @@
   {
    "idempotency_key": "2026-12-22:evening",
    "sent_at": "2026-12-22T12:00:02.105727+00:00"
-  },
-  {
-   "idempotency_key": "2026-12-23:morning",
-   "sent_at": "2026-12-22T23:00:01.764794+00:00"
-  },
-  {
-   "idempotency_key": "2026-12-23:week-image",
-   "sent_at": "2026-12-22T23:00:03.194773+00:00"
   }
  ],
  "changes": []
