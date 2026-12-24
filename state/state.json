@@ -1,10 +1,10 @@
 {
  "version": 1,
- "exported_at": "2026-12-23T23:00:02.902178+00:00",
+ "exported_at": "2026-12-24T12:00:02.383780+00:00",
  "provider_cache": [
   {
    "provider": "indicators",
-   "updated_at": "2026-12-23T20:04:34.089822+00:00",
+   "updated_at": "2026-12-24T09:01:56.349482+00:00",
    "payload": {
     "provider": "indicators",
     "events": [
@@ -997,12 +997,12 @@
     ],
     "coverage_start": "2026-12-09",
     "coverage_end": "2028-01-28",
-    "fetched_at": "2026-12-23T20:04:09.416591+00:00"
+    "fetched_at": "2026-12-24T09:01:12.518426+00:00"
    }
   },
   {
    "provider": "markets",
-   "updated_at": "2026-12-23T20:03:19.457038+00:00",
+   "updated_at": "2026-12-24T09:00:39.207128+00:00",
    "payload": {
     "provider": "markets",
     "events": [],
@@ -16544,12 +16544,12 @@
     ],
     "coverage_start": "2026-12-09",
     "coverage_end": "2028-01-28",
-    "fetched_at": "2026-12-23T20:03:08.000314+00:00"
+    "fetched_at": "2026-12-24T09:00:28.186865+00:00"
    }
   },
   {
    "provider": "monetary",
-   "updated_at": "2026-12-23T20:03:27.936129+00:00",
+   "updated_at": "2026-12-24T09:00:46.606550+00:00",
    "payload": {
     "provider": "monetary",
     "events": [
@@ -16860,12 +16860,12 @@
     ],
     "coverage_start": "2026-12-09",
     "coverage_end": "2028-01-28",
-    "fetched_at": "2026-12-23T20:03:19.467868+00:00"
+    "fetched_at": "2026-12-24T09:00:39.219337+00:00"
    }
   },
   {
    "provider": "options",
-   "updated_at": "2026-12-23T20:03:39.719076+00:00",
+   "updated_at": "2026-12-24T09:00:57.129382+00:00",
    "payload": {
     "provider": "options",
     "events": [
@@ -17693,12 +17693,12 @@
     ],
     "coverage_start": "2026-12-09",
     "coverage_end": "2028-01-28",
-    "fetched_at": "2026-12-23T20:03:27.937230+00:00"
+    "fetched_at": "2026-12-24T09:00:46.609099+00:00"
    }
   },
   {
    "provider": "rebalances",
-   "updated_at": "2026-12-23T20:04:09.415608+00:00",
+   "updated_at": "2026-12-24T09:01:12.517199+00:00",
    "payload": {
     "provider": "rebalances",
     "events": [
@@ -17724,10 +17724,188 @@
       "announcement_date": "2026-09-04",
       "implementation_date": "2026-09-18",
       "effective_date": "2026-09-21"
+     },
+     {
+      "id": "msci:KR:2027-03-01",
+      "category": "msci",
+      "title": "MSCI 정기 리뷰 반영 예정 (미확정)",
+      "market": "KR",
+      "trade_date": "2027-02-26",
+      "slot": "morning",
+      "phase": "implementation",
+      "occurs_at": null,
+      "details": [
+       "공식 발표일과 효력일은 확인됨. 종가 반영일은 개별 리뷰 발표문 확인 전 추정값입니다.",
+       "리뷰: February 2027 / 효력일: 2027-03-01"
+      ],
+      "sources": [
+       "https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf"
+      ],
+      "confirmed": false,
+      "announcement_date": "2027-02-09",
+      "implementation_date": "2027-02-26",
+      "effective_date": "2027-03-01"
+     },
+     {
+      "id": "msci:US:2027-03-01",
+      "category": "msci",
+      "title": "MSCI 정기 리뷰 반영 예정 (미확정)",
+      "market": "US",
+      "trade_date": "2027-02-26",
+      "slot": "evening",
+      "phase": "implementation",
+      "occurs_at": null,
+      "details": [
+       "공식 발표일과 효력일은 확인됨. 종가 반영일은 개별 리뷰 발표문 확인 전 추정값입니다.",
+       "리뷰: February 2027 / 효력일: 2027-03-01"
+      ],
+      "sources": [
+       "https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf"
+      ],
+      "confirmed": false,
+      "announcement_date": "2027-02-09",
+      "implementation_date": "2027-02-26",
+      "effective_date": "2027-03-01"
+     },
+     {
+      "id": "msci:KR:2027-05-28",
+      "category": "msci",
+      "title": "MSCI 정기 리뷰 반영 예정 (미확정)",
+      "market": "KR",
+      "trade_date": "2027-05-27",
+      "slot": "morning",
+      "phase": "implementation",
+      "occurs_at": null,
+      "details": [
+       "공식 발표일과 효력일은 확인됨. 종가 반영일은 개별 리뷰 발표문 확인 전 추정값입니다.",
+       "리뷰: May 2027 / 효력일: 2027-05-28"
+      ],
+      "sources": [
+       "https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf"
+      ],
+      "confirmed": false,
+      "announcement_date": "2027-05-10",
+      "implementation_date": "2027-05-27",
+      "effective_date": "2027-05-28"
+     },
+     {
+      "id": "msci:US:2027-05-28",
+      "category": "msci",
+      "title": "MSCI 정기 리뷰 반영 예정 (미확정)",
+      "market": "US",
+      "trade_date": "2027-05-27",
+      "slot": "evening",
+      "phase": "implementation",
+      "occurs_at": null,
+      "details": [
+       "공식 발표일과 효력일은 확인됨. 종가 반영일은 개별 리뷰 발표문 확인 전 추정값입니다.",
+       "리뷰: May 2027 / 효력일: 2027-05-28"
+      ],
+      "sources": [
+       "https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf"
+      ],
+      "confirmed": false,
+      "announcement_date": "2027-05-10",
+      "implementation_date": "2027-05-27",
+      "effective_date": "2027-05-28"
+     },
+     {
+      "id": "msci:KR:2027-09-01",
+      "category": "msci",
+      "title": "MSCI 정기 리뷰 반영 예정 (미확정)",
+      "market": "KR",
+      "trade_date": "2027-08-31",
+      "slot": "morning",
+      "phase": "implementation",
+      "occurs_at": null,
+      "details": [
+       "공식 발표일과 효력일은 확인됨. 종가 반영일은 개별 리뷰 발표문 확인 전 추정값입니다.",
+       "리뷰: August 2027 / 효력일: 2027-09-01"
+      ],
+      "sources": [
+       "https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf"
+      ],
+      "confirmed": false,
+      "announcement_date": "2027-08-12",
+      "implementation_date": "2027-08-31",
+      "effective_date": "2027-09-01"
+     },
+     {
+      "id": "msci:US:2027-09-01",
+      "category": "msci",
+      "title": "MSCI 정기 리뷰 반영 예정 (미확정)",
+      "market": "US",
+      "trade_date": "2027-08-31",
+      "slot": "evening",
+      "phase": "implementation",
+      "occurs_at": null,
+      "details": [
+       "공식 발표일과 효력일은 확인됨. 종가 반영일은 개별 리뷰 발표문 확인 전 추정값입니다.",
+       "리뷰: August 2027 / 효력일: 2027-09-01"
+      ],
+      "sources": [
+       "https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf"
+      ],
+      "confirmed": false,
+      "announcement_date": "2027-08-12",
+      "implementation_date": "2027-08-31",
+      "effective_date": "2027-09-01"
+     },
+     {
+      "id": "msci:KR:2027-12-01",
+      "category": "msci",
+      "title": "MSCI 정기 리뷰 반영 예정 (미확정)",
+      "market": "KR",
+      "trade_date": "2027-11-30",
+      "slot": "morning",
+      "phase": "implementation",
+      "occurs_at": null,
+      "details": [
+       "공식 발표일과 효력일은 확인됨. 종가 반영일은 개별 리뷰 발표문 확인 전 추정값입니다.",
+       "리뷰: November 2027 / 효력일: 2027-12-01"
+      ],
+      "sources": [
+       "https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf"
+      ],
+      "confirmed": false,
+      "announcement_date": "2027-11-11",
+      "implementation_date": "2027-11-30",
+      "effective_date": "2027-12-01"
+     },
+     {
+      "id": "msci:US:2027-12-01",
+      "category": "msci",
+      "title": "MSCI 정기 리뷰 반영 예정 (미확정)",
+      "market": "US",
+      "trade_date": "2027-11-30",
+      "slot": "evening",
+      "phase": "implementation",
+      "occurs_at": null,
+      "details": [
+       "공식 발표일과 효력일은 확인됨. 종가 반영일은 개별 리뷰 발표문 확인 전 추정값입니다.",
+       "리뷰: November 2027 / 효력일: 2027-12-01"
+      ],
+      "sources": [
+       "https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf"
+      ],
+      "confirmed": false,
+      "announcement_date": "2027-11-11",
+      "implementation_date": "2027-11-30",
+      "effective_date": "2027-12-01"
      }
     ],
     "sessions": [],
     "sources": [
+     "https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf",
+     "https://www.msci.com/eqb/gimi/stdindex/index_review.html",
+     "https://www.msci.com/eqb/pressreleases/archive/MSCI_Nov26_QIRPR.pdf",
+     "https://www.msci.com/eqb/pressreleases/archive/MSCI_Aug26_QIRPR.pdf",
+     "https://www.msci.com/eqb/pressreleases/archive/MSCI_May26_QIRPR.pdf",
+     "https://www.msci.com/eqb/pressreleases/archive/MSCI_Feb26_QIRPR.pdf",
+     "https://www.msci.com/eqb/pressreleases/archive/MSCI_Nov25_QIRPR.pdf",
+     "https://www.msci.com/eqb/pressreleases/archive/MSCI_Aug25_QIRPR.pdf",
+     "https://www.msci.com/eqb/pressreleases/archive/MSCI_May25_QIRPR.pdf",
+     "https://www.msci.com/eqb/pressreleases/archive/MSCI_Feb25_QIRPR.pdf",
      "https://ir.nasdaq.com/rss/news-releases.xml",
      "https://ir.nasdaq.com/news-and-events/press-releases",
      "https://ir.nasdaq.com/news-and-events/press-releases?page=0",
@@ -17735,8 +17913,6 @@
      "https://ir.nasdaq.com/news-and-events/press-releases?page=2"
     ],
     "warnings": [
-     "MSCI 향후 리뷰 일정: 수집 또는 해석 실패 (FetchError). 일정 없음으로 판단할 수 없습니다.",
-     "MSCI 리뷰 발표 목록: 수집 또는 해석 실패 (FetchError). 일정 없음으로 판단할 수 없습니다.",
      "nasdaq 방법론: 수집 또는 해석 실패 (FetchError). 일정 없음으로 판단할 수 없습니다.",
      "sp500 방법론: 수집 또는 해석 실패 (FetchError). 일정 없음으로 판단할 수 없습니다.",
      "nasdaq 개별 공지 nasdaq-announces-annual-reconstitution-nasdaq-100-indexr: 수집 또는 해석 실패 (ValueError). 일정 없음으로 판단할 수 없습니다.",
@@ -17750,15 +17926,16 @@
      "리밸런싱 확인범위: MSCI 공개 정기 리뷰 자료와 Nasdaq/S&P 공개 최신 뉴스 및 최대 3개 추가 페이지입니다. 향후 미발표 일정·수시 편출입·특별 변경 전체의 부재는 보장하지 않습니다.",
      "현재 확인 실패 항목 1개에 이전의 공식 확인값을 유지했습니다."
     ],
-    "successful_scopes": [],
+    "successful_scopes": [
+     "msci"
+    ],
     "failed_scopes": [
-     "msci",
      "nasdaq",
      "sp500"
     ],
     "coverage_start": null,
     "coverage_end": null,
-    "fetched_at": "2026-12-23T20:03:39.720475+00:00"
+    "fetched_at": "2026-12-24T09:00:57.131597+00:00"
    }
   }
  ],
@@ -18822,6 +18999,10 @@
   {
    "idempotency_key": "2026-12-24:week-image",
    "sent_at": "2026-12-23T23:00:02.901029+00:00"
+  },
+  {
+   "idempotency_key": "2026-12-24:evening",
+   "sent_at": "2026-12-24T12:00:02.382344+00:00"
   }
  ],
  "changes": []
