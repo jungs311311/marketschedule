@@ -1,10 +1,10 @@
 {
  "version": 1,
- "exported_at": "2026-12-24T23:00:04.451057+00:00",
+ "exported_at": "2026-12-24T12:00:02.383780+00:00",
  "provider_cache": [
   {
    "provider": "indicators",
-   "updated_at": "2026-12-24T20:01:58.467452+00:00",
+   "updated_at": "2026-12-24T09:01:56.349482+00:00",
    "payload": {
     "provider": "indicators",
     "events": [
@@ -995,18 +995,54 @@
     "failed_scopes": [
      "us_pce"
     ],
-    "coverage_start": "2026-12-10",
-    "coverage_end": "2028-01-29",
-    "fetched_at": "2026-12-24T20:01:15.168707+00:00"
+    "coverage_start": "2026-12-09",
+    "coverage_end": "2028-01-28",
+    "fetched_at": "2026-12-24T09:01:12.518426+00:00"
    }
   },
   {
    "provider": "markets",
-   "updated_at": "2026-12-24T20:00:40.104437+00:00",
+   "updated_at": "2026-12-24T09:00:39.207128+00:00",
    "payload": {
     "provider": "markets",
     "events": [],
     "sessions": [
+     {
+      "market": "JP",
+      "date": "2026-11-24",
+      "status": "open",
+      "reason": "정상 개장",
+      "open_at": "2026-11-24T09:00:00+09:00",
+      "close_at": "2026-11-24T15:30:00+09:00",
+      "sources": [
+       "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
+      ],
+      "confirmed": true
+     },
+     {
+      "market": "KR",
+      "date": "2026-11-24",
+      "status": "open",
+      "reason": "정상 개장",
+      "open_at": "2026-11-24T09:00:00+09:00",
+      "close_at": "2026-11-24T15:30:00+09:00",
+      "sources": [
+       "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp"
+      ],
+      "confirmed": true
+     },
+     {
+      "market": "US",
+      "date": "2026-11-24",
+      "status": "open",
+      "reason": "정상 개장",
+      "open_at": "2026-11-24T09:30:00-05:00",
+      "close_at": "2026-11-24T16:00:00-05:00",
+      "sources": [
+       "https://www.nyse.com/trade/hours-calendars"
+      ],
+      "confirmed": true
+     },
      {
       "market": "JP",
       "date": "2026-11-25",
@@ -16486,42 +16522,6 @@
        "https://www.nyse.com/trade/hours-calendars"
       ],
       "confirmed": true
-     },
-     {
-      "market": "JP",
-      "date": "2028-01-29",
-      "status": "unknown",
-      "reason": "공식 연간 일정 미발표 또는 수집 실패",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
-      ],
-      "confirmed": false
-     },
-     {
-      "market": "KR",
-      "date": "2028-01-29",
-      "status": "unknown",
-      "reason": "공식 연간 일정 미발표 또는 수집 실패",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp"
-      ],
-      "confirmed": false
-     },
-     {
-      "market": "US",
-      "date": "2028-01-29",
-      "status": "closed",
-      "reason": "주말",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://www.nyse.com/trade/hours-calendars"
-      ],
-      "confirmed": true
      }
     ],
     "sources": [
@@ -16533,7 +16533,7 @@
      "한국시장 2026년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2027년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2028년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
-     "현재 확인 실패 항목 440개에 이전의 공식 확인값을 유지했습니다."
+     "현재 확인 실패 항목 441개에 이전의 공식 확인값을 유지했습니다."
     ],
     "successful_scopes": [
      "US"
@@ -16542,14 +16542,14 @@
      "JP",
      "KR"
     ],
-    "coverage_start": "2026-12-10",
-    "coverage_end": "2028-01-29",
-    "fetched_at": "2026-12-24T20:00:28.800188+00:00"
+    "coverage_start": "2026-12-09",
+    "coverage_end": "2028-01-28",
+    "fetched_at": "2026-12-24T09:00:28.186865+00:00"
    }
   },
   {
    "provider": "monetary",
-   "updated_at": "2026-12-24T20:00:47.690405+00:00",
+   "updated_at": "2026-12-24T09:00:46.606550+00:00",
    "payload": {
     "provider": "monetary",
     "events": [
@@ -16849,7 +16849,7 @@
      "FOMC 아직 확인되지 않은 연도: [2028]",
      "한국은행 2027년 수집 실패: ValueError: 한국은행 2027년 일정 제목을 확인할 수 없습니다",
      "한국은행 2028년 수집 실패: ValueError: 한국은행 2028년 일정 제목을 확인할 수 없습니다",
-     "현재 확인 실패 항목 3개에 이전의 공식 확인값을 유지했습니다."
+     "현재 확인 실패 항목 2개에 이전의 공식 확인값을 유지했습니다."
     ],
     "successful_scopes": [
      "dst"
@@ -16858,14 +16858,14 @@
      "fomc",
      "bok"
     ],
-    "coverage_start": "2026-12-10",
-    "coverage_end": "2028-01-29",
-    "fetched_at": "2026-12-24T20:00:40.116333+00:00"
+    "coverage_start": "2026-12-09",
+    "coverage_end": "2028-01-28",
+    "fetched_at": "2026-12-24T09:00:39.219337+00:00"
    }
   },
   {
    "provider": "options",
-   "updated_at": "2026-12-24T20:00:57.815502+00:00",
+   "updated_at": "2026-12-24T09:00:57.129382+00:00",
    "payload": {
     "provider": "options",
     "events": [
@@ -17691,14 +17691,14 @@
     "failed_scopes": [
      "us_options"
     ],
-    "coverage_start": "2026-12-10",
-    "coverage_end": "2028-01-29",
-    "fetched_at": "2026-12-24T20:00:47.693034+00:00"
+    "coverage_start": "2026-12-09",
+    "coverage_end": "2028-01-28",
+    "fetched_at": "2026-12-24T09:00:46.609099+00:00"
    }
   },
   {
    "provider": "rebalances",
-   "updated_at": "2026-12-24T20:01:15.167449+00:00",
+   "updated_at": "2026-12-24T09:01:12.517199+00:00",
    "payload": {
     "provider": "rebalances",
     "events": [
@@ -17935,7 +17935,7 @@
     ],
     "coverage_start": null,
     "coverage_end": null,
-    "fetched_at": "2026-12-24T20:00:57.816588+00:00"
+    "fetched_at": "2026-12-24T09:00:57.131597+00:00"
    }
   }
  ],
@@ -19003,14 +19003,6 @@
   {
    "idempotency_key": "2026-12-24:evening",
    "sent_at": "2026-12-24T12:00:02.382344+00:00"
-  },
-  {
-   "idempotency_key": "2026-12-25:morning",
-   "sent_at": "2026-12-24T23:00:01.518605+00:00"
-  },
-  {
-   "idempotency_key": "2026-12-25:week-image",
-   "sent_at": "2026-12-24T23:00:04.450010+00:00"
   }
  ],
  "changes": []
