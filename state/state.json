@@ -1,10 +1,10 @@
 {
  "version": 1,
- "exported_at": "2026-12-31T23:00:04.829350+00:00",
+ "exported_at": "2026-12-31T12:00:02.224277+00:00",
  "provider_cache": [
   {
    "provider": "indicators",
-   "updated_at": "2026-12-31T20:01:38.879943+00:00",
+   "updated_at": "2026-12-31T09:01:46.212014+00:00",
    "payload": {
     "provider": "indicators",
     "events": [
@@ -975,18 +975,54 @@
     "failed_scopes": [
      "us_pce"
     ],
-    "coverage_start": "2026-12-17",
-    "coverage_end": "2028-02-05",
-    "fetched_at": "2026-12-31T20:01:14.331865+00:00"
+    "coverage_start": "2026-12-16",
+    "coverage_end": "2028-02-04",
+    "fetched_at": "2026-12-31T09:01:14.173191+00:00"
    }
   },
   {
    "provider": "markets",
-   "updated_at": "2026-12-31T20:00:38.793604+00:00",
+   "updated_at": "2026-12-31T09:00:39.738409+00:00",
    "payload": {
     "provider": "markets",
     "events": [],
     "sessions": [
+     {
+      "market": "JP",
+      "date": "2026-12-01",
+      "status": "open",
+      "reason": "정상 개장",
+      "open_at": "2026-12-01T09:00:00+09:00",
+      "close_at": "2026-12-01T15:30:00+09:00",
+      "sources": [
+       "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
+      ],
+      "confirmed": true
+     },
+     {
+      "market": "KR",
+      "date": "2026-12-01",
+      "status": "open",
+      "reason": "정상 개장",
+      "open_at": "2026-12-01T09:00:00+09:00",
+      "close_at": "2026-12-01T15:30:00+09:00",
+      "sources": [
+       "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp"
+      ],
+      "confirmed": true
+     },
+     {
+      "market": "US",
+      "date": "2026-12-01",
+      "status": "open",
+      "reason": "정상 개장",
+      "open_at": "2026-12-01T09:30:00-05:00",
+      "close_at": "2026-12-01T16:00:00-05:00",
+      "sources": [
+       "https://www.nyse.com/trade/hours-calendars"
+      ],
+      "confirmed": true
+     },
      {
       "market": "JP",
       "date": "2026-12-02",
@@ -16466,42 +16502,6 @@
        "https://www.nyse.com/trade/hours-calendars"
       ],
       "confirmed": true
-     },
-     {
-      "market": "JP",
-      "date": "2028-02-05",
-      "status": "unknown",
-      "reason": "공식 연간 일정 미발표 또는 수집 실패",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
-      ],
-      "confirmed": false
-     },
-     {
-      "market": "KR",
-      "date": "2028-02-05",
-      "status": "unknown",
-      "reason": "공식 연간 일정 미발표 또는 수집 실패",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://open.krx.co.kr/contents/MKD/01/0110/01100305/MKD01100305.jsp"
-      ],
-      "confirmed": false
-     },
-     {
-      "market": "US",
-      "date": "2028-02-05",
-      "status": "closed",
-      "reason": "주말",
-      "open_at": null,
-      "close_at": null,
-      "sources": [
-       "https://www.nyse.com/trade/hours-calendars"
-      ],
-      "confirmed": true
      }
     ],
     "sources": [
@@ -16513,7 +16513,7 @@
      "한국시장 2026년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2027년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2028년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
-     "현재 확인 실패 항목 448개에 이전의 공식 확인값을 유지했습니다."
+     "현재 확인 실패 항목 450개에 이전의 공식 확인값을 유지했습니다."
     ],
     "successful_scopes": [],
     "failed_scopes": [
@@ -16521,14 +16521,14 @@
      "JP",
      "KR"
     ],
-    "coverage_start": "2026-12-17",
-    "coverage_end": "2028-02-05",
-    "fetched_at": "2026-12-31T20:00:28.400322+00:00"
+    "coverage_start": "2026-12-16",
+    "coverage_end": "2028-02-04",
+    "fetched_at": "2026-12-31T09:00:28.940199+00:00"
    }
   },
   {
    "provider": "monetary",
-   "updated_at": "2026-12-31T20:00:45.728880+00:00",
+   "updated_at": "2026-12-31T09:00:47.204614+00:00",
    "payload": {
     "provider": "monetary",
     "events": [
@@ -16596,26 +16596,6 @@
       "effective_date": null
      },
      {
-      "id": "bok:2027-01-14",
-      "category": "bok",
-      "title": "한국은행 기준금리 결정회의",
-      "market": "KR",
-      "trade_date": "2027-01-14",
-      "slot": "morning",
-      "phase": "rate_decision",
-      "occurs_at": null,
-      "details": [
-       "통화정책방향 결정회의 · 발표 시각은 당일 한국은행 공지 확인"
-      ],
-      "sources": [
-       "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&year=2027"
-      ],
-      "confirmed": true,
-      "announcement_date": null,
-      "implementation_date": null,
-      "effective_date": null
-     },
-     {
       "id": "fomc:2027-01-27",
       "category": "fomc",
       "title": "FOMC 금리 결정",
@@ -16630,26 +16610,6 @@
       ],
       "sources": [
        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-      ],
-      "confirmed": true,
-      "announcement_date": null,
-      "implementation_date": null,
-      "effective_date": null
-     },
-     {
-      "id": "bok:2027-02-25",
-      "category": "bok",
-      "title": "한국은행 기준금리 결정회의",
-      "market": "KR",
-      "trade_date": "2027-02-25",
-      "slot": "morning",
-      "phase": "rate_decision",
-      "occurs_at": null,
-      "details": [
-       "통화정책방향 결정회의 · 발표 시각은 당일 한국은행 공지 확인"
-      ],
-      "sources": [
-       "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&year=2027"
       ],
       "confirmed": true,
       "announcement_date": null,
@@ -16701,26 +16661,6 @@
       "effective_date": null
      },
      {
-      "id": "bok:2027-04-09",
-      "category": "bok",
-      "title": "한국은행 기준금리 결정회의",
-      "market": "KR",
-      "trade_date": "2027-04-09",
-      "slot": "morning",
-      "phase": "rate_decision",
-      "occurs_at": null,
-      "details": [
-       "통화정책방향 결정회의 · 발표 시각은 당일 한국은행 공지 확인"
-      ],
-      "sources": [
-       "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&year=2027"
-      ],
-      "confirmed": true,
-      "announcement_date": null,
-      "implementation_date": null,
-      "effective_date": null
-     },
-     {
       "id": "fomc:2027-04-28",
       "category": "fomc",
       "title": "FOMC 금리 결정",
@@ -16735,26 +16675,6 @@
       ],
       "sources": [
        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-      ],
-      "confirmed": true,
-      "announcement_date": null,
-      "implementation_date": null,
-      "effective_date": null
-     },
-     {
-      "id": "bok:2027-05-27",
-      "category": "bok",
-      "title": "한국은행 기준금리 결정회의",
-      "market": "KR",
-      "trade_date": "2027-05-27",
-      "slot": "morning",
-      "phase": "rate_decision",
-      "occurs_at": null,
-      "details": [
-       "통화정책방향 결정회의 · 발표 시각은 당일 한국은행 공지 확인"
-      ],
-      "sources": [
-       "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&year=2027"
       ],
       "confirmed": true,
       "announcement_date": null,
@@ -16783,26 +16703,6 @@
       "effective_date": null
      },
      {
-      "id": "bok:2027-07-15",
-      "category": "bok",
-      "title": "한국은행 기준금리 결정회의",
-      "market": "KR",
-      "trade_date": "2027-07-15",
-      "slot": "morning",
-      "phase": "rate_decision",
-      "occurs_at": null,
-      "details": [
-       "통화정책방향 결정회의 · 발표 시각은 당일 한국은행 공지 확인"
-      ],
-      "sources": [
-       "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&year=2027"
-      ],
-      "confirmed": true,
-      "announcement_date": null,
-      "implementation_date": null,
-      "effective_date": null
-     },
-     {
       "id": "fomc:2027-07-28",
       "category": "fomc",
       "title": "FOMC 금리 결정",
@@ -16824,26 +16724,6 @@
       "effective_date": null
      },
      {
-      "id": "bok:2027-08-26",
-      "category": "bok",
-      "title": "한국은행 기준금리 결정회의",
-      "market": "KR",
-      "trade_date": "2027-08-26",
-      "slot": "morning",
-      "phase": "rate_decision",
-      "occurs_at": null,
-      "details": [
-       "통화정책방향 결정회의 · 발표 시각은 당일 한국은행 공지 확인"
-      ],
-      "sources": [
-       "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&year=2027"
-      ],
-      "confirmed": true,
-      "announcement_date": null,
-      "implementation_date": null,
-      "effective_date": null
-     },
-     {
       "id": "fomc:2027-09-15",
       "category": "fomc",
       "title": "FOMC 금리 결정",
@@ -16858,26 +16738,6 @@
       ],
       "sources": [
        "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-      ],
-      "confirmed": true,
-      "announcement_date": null,
-      "implementation_date": null,
-      "effective_date": null
-     },
-     {
-      "id": "bok:2027-10-15",
-      "category": "bok",
-      "title": "한국은행 기준금리 결정회의",
-      "market": "KR",
-      "trade_date": "2027-10-15",
-      "slot": "morning",
-      "phase": "rate_decision",
-      "occurs_at": null,
-      "details": [
-       "통화정책방향 결정회의 · 발표 시각은 당일 한국은행 공지 확인"
-      ],
-      "sources": [
-       "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&year=2027"
       ],
       "confirmed": true,
       "announcement_date": null,
@@ -16948,32 +16808,12 @@
       "announcement_date": null,
       "implementation_date": null,
       "effective_date": null
-     },
-     {
-      "id": "bok:2027-11-25",
-      "category": "bok",
-      "title": "한국은행 기준금리 결정회의",
-      "market": "KR",
-      "trade_date": "2027-11-25",
-      "slot": "morning",
-      "phase": "rate_decision",
-      "occurs_at": null,
-      "details": [
-       "통화정책방향 결정회의 · 발표 시각은 당일 한국은행 공지 확인"
-      ],
-      "sources": [
-       "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&year=2027"
-      ],
-      "confirmed": true,
-      "announcement_date": null,
-      "implementation_date": null,
-      "effective_date": null
      }
     ],
     "sessions": [],
     "sources": [
      "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-     "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&year=2027",
+     "https://www.bok.or.kr/portal/singl/crncyPolicyDrcMtg/listYear.do?menuNo=200755&mtgSe=A&year=2026",
      "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst"
     ],
     "warnings": [
@@ -16986,7 +16826,7 @@
      "FOMC 2027-10-27: 공식 발표 시각 미확인",
      "FOMC 2027-11-17: 공식 발표 시각 미확인",
      "FOMC 아직 확인되지 않은 연도: [2028]",
-     "한국은행 2026년 수집 실패: ValueError: 한국은행 2026년 일정 제목을 확인할 수 없습니다",
+     "한국은행 2027년 수집 실패: ValueError: 한국은행 2027년 일정 제목을 확인할 수 없습니다",
      "한국은행 2028년 수집 실패: ValueError: 한국은행 2028년 일정 제목을 확인할 수 없습니다",
      "현재 확인 실패 항목 3개에 이전의 공식 확인값을 유지했습니다."
     ],
@@ -16997,14 +16837,14 @@
      "fomc",
      "bok"
     ],
-    "coverage_start": "2026-12-17",
-    "coverage_end": "2028-02-05",
-    "fetched_at": "2026-12-31T20:00:38.804342+00:00"
+    "coverage_start": "2026-12-16",
+    "coverage_end": "2028-02-04",
+    "fetched_at": "2026-12-31T09:00:39.749435+00:00"
    }
   },
   {
    "provider": "options",
-   "updated_at": "2026-12-31T20:00:56.942840+00:00",
+   "updated_at": "2026-12-31T09:00:58.757965+00:00",
    "payload": {
     "provider": "options",
     "events": [
@@ -17808,14 +17648,14 @@
     "failed_scopes": [
      "us_options"
     ],
-    "coverage_start": "2026-12-17",
-    "coverage_end": "2028-02-05",
-    "fetched_at": "2026-12-31T20:00:45.731181+00:00"
+    "coverage_start": "2026-12-16",
+    "coverage_end": "2028-02-04",
+    "fetched_at": "2026-12-31T09:00:47.206666+00:00"
    }
   },
   {
    "provider": "rebalances",
-   "updated_at": "2026-12-31T20:01:14.330683+00:00",
+   "updated_at": "2026-12-31T09:01:14.172229+00:00",
    "payload": {
     "provider": "rebalances",
     "events": [
@@ -18052,7 +17892,7 @@
     ],
     "coverage_start": null,
     "coverage_end": null,
-    "fetched_at": "2026-12-31T20:00:56.945150+00:00"
+    "fetched_at": "2026-12-31T09:00:58.759919+00:00"
    }
   }
  ],
@@ -19204,14 +19044,6 @@
   {
    "idempotency_key": "2026-12-31:evening",
    "sent_at": "2026-12-31T12:00:02.223019+00:00"
-  },
-  {
-   "idempotency_key": "2027-01-01:morning",
-   "sent_at": "2026-12-31T23:00:01.939494+00:00"
-  },
-  {
-   "idempotency_key": "2027-01-01:week-image",
-   "sent_at": "2026-12-31T23:00:04.827933+00:00"
   }
  ],
  "changes": []
