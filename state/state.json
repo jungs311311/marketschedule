@@ -1,10 +1,10 @@
 {
  "version": 1,
- "exported_at": "2027-01-01T23:00:05.101281+00:00",
+ "exported_at": "2027-01-02T12:00:01.851679+00:00",
  "provider_cache": [
   {
    "provider": "indicators",
-   "updated_at": "2027-01-01T20:05:32.329539+00:00",
+   "updated_at": "2027-01-02T09:05:25.979339+00:00",
    "payload": {
     "provider": "indicators",
     "events": [
@@ -977,12 +977,12 @@
     ],
     "coverage_start": "2026-12-18",
     "coverage_end": "2028-02-06",
-    "fetched_at": "2027-01-01T20:01:36.116389+00:00"
+    "fetched_at": "2027-01-02T09:01:30.488835+00:00"
    }
   },
   {
    "provider": "markets",
-   "updated_at": "2027-01-01T20:00:57.244840+00:00",
+   "updated_at": "2027-01-02T09:00:55.562769+00:00",
    "payload": {
     "provider": "markets",
     "events": [],
@@ -16494,26 +16494,25 @@
      {
       "market": "US",
       "date": "2028-02-06",
-      "status": "closed",
-      "reason": "주말",
+      "status": "unknown",
+      "reason": "공식 연간 일정 미발표 또는 수집 실패",
       "open_at": null,
       "close_at": null,
       "sources": [
        "https://www.nyse.com/trade/hours-calendars"
       ],
-      "confirmed": true
+      "confirmed": false
      }
     ],
     "sources": [
-     "https://www.nyse.com/trade/hours-calendars",
      "https://www.jpx.co.jp/english/corporate/about-jpx/calendar/"
     ],
     "warnings": [
-     "Nasdaq 교차검증 실패: ValueError: Nasdaq 휴장 표 없음",
+     "미국시장 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2026년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2027년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
      "한국시장 2028년 일정 수집 실패: FetchError: Source request failed (HTTPError)",
-     "현재 확인 실패 항목 446개에 이전의 공식 확인값을 유지했습니다."
+     "현재 확인 실패 항목 847개에 이전의 공식 확인값을 유지했습니다."
     ],
     "successful_scopes": [],
     "failed_scopes": [
@@ -16523,12 +16522,12 @@
     ],
     "coverage_start": "2026-12-18",
     "coverage_end": "2028-02-06",
-    "fetched_at": "2027-01-01T20:00:45.872315+00:00"
+    "fetched_at": "2027-01-02T09:00:42.448308+00:00"
    }
   },
   {
    "provider": "monetary",
-   "updated_at": "2027-01-01T20:01:04.803745+00:00",
+   "updated_at": "2027-01-02T09:01:01.698271+00:00",
    "payload": {
     "provider": "monetary",
     "events": [
@@ -16999,12 +16998,12 @@
     ],
     "coverage_start": "2026-12-18",
     "coverage_end": "2028-02-06",
-    "fetched_at": "2027-01-01T20:00:57.252699+00:00"
+    "fetched_at": "2027-01-02T09:00:55.572257+00:00"
    }
   },
   {
    "provider": "options",
-   "updated_at": "2027-01-01T20:01:16.450587+00:00",
+   "updated_at": "2027-01-02T09:01:12.440632+00:00",
    "payload": {
     "provider": "options",
     "events": [
@@ -17810,12 +17809,12 @@
     ],
     "coverage_start": "2026-12-18",
     "coverage_end": "2028-02-06",
-    "fetched_at": "2027-01-01T20:01:04.805299+00:00"
+    "fetched_at": "2027-01-02T09:01:01.699439+00:00"
    }
   },
   {
    "provider": "rebalances",
-   "updated_at": "2027-01-01T20:01:36.115340+00:00",
+   "updated_at": "2027-01-02T09:01:30.488186+00:00",
    "payload": {
     "provider": "rebalances",
     "events": [
@@ -18052,7 +18051,7 @@
     ],
     "coverage_start": null,
     "coverage_end": null,
-    "fetched_at": "2027-01-01T20:01:16.451862+00:00"
+    "fetched_at": "2027-01-02T09:01:12.441618+00:00"
    }
   }
  ],
@@ -19224,6 +19223,10 @@
   {
    "idempotency_key": "2027-01-02:week-image",
    "sent_at": "2027-01-01T23:00:05.100109+00:00"
+  },
+  {
+   "idempotency_key": "2027-01-02:evening",
+   "sent_at": "2027-01-02T12:00:01.850546+00:00"
   }
  ],
  "changes": []
